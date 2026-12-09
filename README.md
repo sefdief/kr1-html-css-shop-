@@ -3,7 +3,7 @@
 Учебный интернет-магазин DIY-электроники в эстетике ранних компьютеров, BBS и warez/demoscene-культуры. Проект собран на React + Vite.
 
 # Ссылка:
-https://sefdief.github.io/kr1-html-css-shop-/
+[https://loacalhost:5](http://localhost:5173/kr1-html-css-shop-/)
 
 ## Запуск в VS Code / PowerShell
 
